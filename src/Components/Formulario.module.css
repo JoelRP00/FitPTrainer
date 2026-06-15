@@ -1,0 +1,38 @@
+.principalLogin {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+}
+.leftSection {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.rightSection {
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: end;
+
+ 
+}
+.formulario{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 300px;
+}
+.login{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #635e5e;
+    border: 1px solid black;
+    padding: 50px;
+    border-radius: 5px;
+    width: 400px;
+    height: 80%;
+}

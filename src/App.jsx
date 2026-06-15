@@ -1,15 +1,13 @@
 import { useState } from 'react'
-import './App.css'
-import TesteComponente from './Components/TesteComponent'
+import Formulario from './components/Formulario'
 
 function App() {
   
 
   return (
-    <div>
-     <TesteComponente />  
-    <div>oi</div>
-    </div>
+    <>
+     <Formulario />  
+    </>
    
   )
 }
